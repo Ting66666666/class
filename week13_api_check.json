@@ -1,0 +1,20 @@
+{
+  "week": 13,
+  "model": "openai/gpt-oss-120b",
+  "checked_at": "2026-12-11T09:57:17",
+  "api_ok": true,
+  "env_ignored_by_git": true,
+  "no_context_answers": [
+    {
+      "question": "每學期申請停修科目以幾科為限？",
+      "truth": "2 科",
+      "model_answer": "每學期最多可申請停修 **2 科**。"
+    },
+    {
+      "question": "心理健康假一學期最多可以請幾天？",
+      "truth": "7 天",
+      "model_answer": "根據教育部規定，心理健康假每學期最高可請 **30 天**（含事假、病假等合併計算）。若需更長時間，須另行申請特別假或其他相關程序。祝你早日恢復健康！"
+    }
+  ],
+  "reflection": "這週學到 API key 要用 .env 存放並加進 .gitignore，不能寫死在程式或截圖外流；也遇到模型停用（404）和請求過大（413）的錯誤，學會先列出可用模型、並用 max_tokens 限制回答長度。"
+}

@@ -22,3 +22,5 @@ jieba
 rank_bm25
 scikit-learn
 sentence-transformers
+openai
+python-dotenv
